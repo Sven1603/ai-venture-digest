@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-11-29T13:29:20.252101",
+  "article_count": 7,
+  "featured_podcast": {
+    "title": "Inside the AI Training Data Market \u2014 Gabe Greenberg, G2i",
+    "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+    "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
+    "source": "Latent Space",
+    "reputation": 0.95,
+    "published": "Fri, 27 Nov 2026 22:19:18 GMT",
+    "thumbnail": "https://i.ytimg.com/vi/lCtMq8jegvo/maxresdefault.jpg",
+    "video_url": null,
+    "content_type": "podcast",
+    "podcast_duration": "00:32:22",
+    "fetched_at": "2026-11-29T13:28:51.538173",
+    "category": "podcast",
+    "is_podcast": true,
+    "score": 0.40687109671006944
+  },
+  "twitter_posts": [
+    {
+      "title": "The best AI coding tools in 2026: A comparison",
+      "url": "https://x.com/swyx",
+      "description": "Cursor vs Windsurf vs Claude Code - which one fits your workflow?",
+      "source": "@swyx",
+      "author": "swyx (Latent Space)",
+      "category": "twitter"
+    },
+    {
+      "title": "Just shipped a new feature using Claude Code in 2 hours",
+      "url": "https://x.com/levelsio",
+      "description": "The prompting patterns that actually work for production code.",
+      "source": "@levelsio",
+      "author": "Pieter Levels",
+      "category": "twitter"
+    },
+    {
+      "title": "New LangGraph features for multi-agent systems",
+      "url": "https://x.com/LangChainAI",
+      "description": "Check out the latest updates for building agent workflows.",
+      "source": "@LangChainAI",
+      "author": "LangChain",
+      "category": "twitter"
+    }
+  ],
+  "categories": {
+    "releases": 1,
+    "business": 4,
+    "launches": 2
+  },
+  "youtube_search_queries": [
+    "AI news this week",
+    "new AI model announcement",
+    "OpenAI announcement",
+    "Anthropic Claude announcement",
+    "Google Gemini announcement",
+    "AI product launch",
+    "AI industry news",
+    "new AI tool launch",
+    "AI funding acquisition news",
+    "AI research breakthrough explained"
+  ],
+  "articles": [
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very li",
+      "source": "Simon Willison",
+      "reputation": 0.9,
+      "published": "2026-11-28T17:45:40+00:00",
+      "thumbnail": null,
+      "video_url": null,
+      "content_type": "releases",
+      "podcast_duration": null,
+      "fetched_at": "2026-11-29T13:29:09.965894",
+      "category": "releases",
+      "score": 0.596700953390625
+    },
+    {
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "description": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "source": "TechCrunch AI",
+      "reputation": 0.9,
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "thumbnail": null,
+      "video_url": null,
+      "content_type": "business",
+      "podcast_duration": null,
+      "fetched_at": "2026-11-29T13:29:08.868580",
+      "category": "business",
+      "score": 0.4653815128854167
+    },
+    {
+      "title": "\ud83e\udde0 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn\u2019t enough, learning from agent traces, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "description": "Community Wisdom 307",
+      "source": "Lenny's Newsletter",
+      "reputation": 0.85,
+      "published": "Sat, 28 Nov 2026 21:00:32 GMT",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+      "video_url": null,
+      "content_type": "business",
+      "podcast_duration": null,
+      "fetched_at": "2026-11-29T13:29:09.894109",
+      "category": "business",
+      "score": 0.45199956513194445
+    },
+    {
+      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "description": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
+      "source": "TechCrunch AI",
+      "reputation": 0.9,
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "thumbnail": null,
+      "video_url": null,
+      "content_type": "business",
+      "podcast_duration": null,
+      "fetched_at": "2026-11-29T13:29:08.868607",
+      "category": "business",
+      "score": 0.42319401283333336
+    },
+    {
+      "title": "ContentIn for Agents",
+      "url": "https://www.producthunt.com/products/contentin",
+      "description": "Schedule LinkedIn posts from Claude or ChatGPT, free\n          \n          \n            Discussion\n            |\n            Link",
+      "source": "Product Hunt",
+      "reputation": 0.85,
+      "published": "2026-11-14T02:37:22-08:00",
+      "thumbnail": null,
+      "video_url": null,
+      "content_type": "launches",
+      "podcast_duration": null,
+      "fetched_at": "2026-11-29T13:29:20.231023",
+      "category": "launches",
+      "score": 0.32166666666666666
+    },
+    {
+      "title": "Is Anthropic the best business in the world?",
+      "url": "https://www.bensbites.com/p/is-anthropic-the-best-business-in",
+      "description": "Lots of visuals to use and learn with.",
+      "source": "Ben's Bites",
+      "reputation": 0.9,
+      "published": "Tue, 27 Oct 2026 14:19:32 GMT",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!F2Ha!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2113279903475122176.jpg",
+      "video_url": null,
+      "content_type": "business",
+      "podcast_duration": null,
+      "fetched_at": "2026-11-29T13:29:09.578732",
+      "category": "business",
+      "score": 0.27
+    },
+    {
+      "title": "mellow",
+      "url": "https://www.producthunt.com/products/mellow-9",
+      "description": "Call AI friends and practice speaking 8 languages\n          \n          \n            Discussion\n            |\n            Link",
+      "source": "Product Hunt",
+      "reputation": 0.85,
+      "published": "2026-11-25T05:58:17-08:00",
+      "thumbnail": null,
+      "video_url": null,
+      "content_type": "launches",
+      "podcast_duration": null,
+      "fetched_at": "2026-11-29T13:29:20.231085",
+      "category": "launches",
+      "score": 0.255
+    }
+  ]
+}
